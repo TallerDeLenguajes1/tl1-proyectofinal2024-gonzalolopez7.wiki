@@ -21,7 +21,7 @@ De la API se extrae datos y estadísticas avanzadas de la ultima temporada termi
 - dreb (deffensive rebounds - promedio de rebotes defensivos ganados por partido)
 - blk (blocks - promedio de bloqueos por partido)
 
-## Creacion de personajes
+# Creacion de personajes
 Usando los datos y las estadísticas de la API se crea cada personaje. Se asignan los datos a los personajes y las estadisticas se simplifican a solo 4 (2 de ataque y 2 de defensa): tiro, creacion, defensaPerimetro y defensaInterior. Las formulas cambian dependiendo el rol del personaje.
 
 ### Formulas estadisticas
