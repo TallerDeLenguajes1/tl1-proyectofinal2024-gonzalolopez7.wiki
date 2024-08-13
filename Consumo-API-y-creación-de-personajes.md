@@ -11,7 +11,7 @@ De la API se extrae datos y estadísticas avanzadas de la ultima temporada termi
 - jerseyNumber (numero de camiseta usado)
 - country (nacionalidad)
 - team (equipo en el que juega)
-### Estadísticas
+#### Estadísticas
 - fg (field goals - porcentaje de tiros de campo convertidos por partido)
 - fg3 (field goals 3pts - porcentaje de tiros de 3 puntos convertidos)
 - ft (free throw - porcentaje de tiros libres convertidos)
